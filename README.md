@@ -1,5 +1,7 @@
 # SwiftDrawnQurve
 
+> **Status, December 2026: parked and archived.** SwiftDrawnQurve tried drawn curves as looping MIDI with Apple Pencil pressure, which a web view can't read. DrawnQurve continues in [DrawnQurve](https://github.com/Enkerli/DrawnQurve). The Swift line (`enkerli-swift` and the plugins built on it) was written on 5 and 6 September 2026 and parked on 13 December 2026, while the suite's plugin work went on in its JUCE and DPF builds. The repository itself doesn't record why work stopped after September.
+
 An iOS/macOS **AUv3 MIDI processor** (`aumi DrwQ`) that turns a drawn line into
 looping MIDI. Draw with a finger or a Pencil; the gesture becomes a curve that
 loops at the speed you drew it, sending control changes, channel pressure, pitch
